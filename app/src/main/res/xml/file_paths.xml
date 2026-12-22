@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Fotografias por enviar (câmara e cópias da galeria); persistem enquanto houver um rascunho -->
+    <files-path name="photos" path="photos/" />
+    <!-- Registo de diagnóstico, para partilhar -->
+    <files-path name="logs" path="logs/" />
+</paths>

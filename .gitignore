@@ -1,0 +1,30 @@
+# Build
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Chaves e configuração local (nunca publicar)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+key store
+key_store
+
+# Artefactos
+*.apk
+*.aab
+
+# Registos de diagnóstico
+*registo*.txt
+*.log
+
+# Capturas geradas pelos testes
+app/src/test/snapshots/
+__pycache__/

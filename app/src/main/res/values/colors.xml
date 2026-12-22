@@ -1,0 +1,7 @@
+<resources>
+    <color name="ic_bg">#404040</color>
+    <color name="sc_fuel">#0F8C73</color>
+    <color name="sc_service">#3D63C9</color>
+    <color name="sc_odometer">#5B636D</color>
+    <color name="sc_reminder">#23272D</color>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LubeMate</string>
+    <string name="sc_fuel">Abastecer</string>
+    <string name="sc_fuel_long">Novo abastecimento</string>
+    <string name="sc_service">Manutenção</string>
+    <string name="sc_service_long">Nova manutenção</string>
+    <string name="sc_odometer">Quilómetros</string>
+    <string name="sc_odometer_long">Registar quilómetros</string>
+    <string name="sc_reminder">Lembrete</string>
+    <string name="sc_reminder_long">Novo lembrete</string>
+</resources>

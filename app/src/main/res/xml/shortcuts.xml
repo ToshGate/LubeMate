@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Atalhos ao manter o dedo sobre o ícone da app -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="fuel" android:enabled="true" android:icon="@drawable/ic_sc_fuel"
+        android:shortcutShortLabel="@string/sc_fuel" android:shortcutLongLabel="@string/sc_fuel_long">
+        <intent android:action="app.lubemate.ADD" android:targetPackage="app.lubemate"
+            android:targetClass="app.lubemate.MainActivity">
+            <extra android:name="add" android:value="FUEL" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="service" android:enabled="true" android:icon="@drawable/ic_sc_service"
+        android:shortcutShortLabel="@string/sc_service" android:shortcutLongLabel="@string/sc_service_long">
+        <intent android:action="app.lubemate.ADD" android:targetPackage="app.lubemate"
+            android:targetClass="app.lubemate.MainActivity">
+            <extra android:name="add" android:value="SERVICE" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="odometer" android:enabled="true" android:icon="@drawable/ic_sc_odometer"
+        android:shortcutShortLabel="@string/sc_odometer" android:shortcutLongLabel="@string/sc_odometer_long">
+        <intent android:action="app.lubemate.ADD" android:targetPackage="app.lubemate"
+            android:targetClass="app.lubemate.MainActivity">
+            <extra android:name="add" android:value="ODOMETER" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="reminder" android:enabled="true" android:icon="@drawable/ic_sc_reminder"
+        android:shortcutShortLabel="@string/sc_reminder" android:shortcutLongLabel="@string/sc_reminder_long">
+        <intent android:action="app.lubemate.ADD" android:targetPackage="app.lubemate"
+            android:targetClass="app.lubemate.MainActivity">
+            <extra android:name="add" android:value="REMINDER" />
+        </intent>
+    </shortcut>
+</shortcuts>
